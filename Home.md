@@ -1,4 +1,3 @@
-# Home
 ## Welcome to the Nebulas Wiki
 This is the Wiki for the official Nebulas golang implementation. For more details , you can see [Nebulas Main Wiki](https://github.com/nebulasio/wiki).
 ## Getting started
