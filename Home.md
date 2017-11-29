@@ -1,12 +1,6 @@
 ## Welcome to the Nebulas Wiki
-This is the Wiki for the official Nebulas golang implementation. For more details , you can see [Nebulas Main Wiki](https://github.com/nebulasio/wiki).
+Nebulas is the first global Blockchain Search Engine in the world.
+Using a universal standard of value to help users find high-value DApps and other information quickly.
+Using a developer-friendly positive feedback mechanism to build a self-evolved Blockchain APP Platform based on value incentives.
+Provide better user experiences, now everyone can use Blockchain.
 ## Getting started
-* [Design Overview](https://github.com/nebulasio/wiki/blob/master/overview.md)
-* [Blockchain](https://github.com/nebulasio/wiki/blob/master/blockchain.md)
-* [MerkleTrie](https://github.com/nebulasio/wiki/blob/master/merkle_trie.md)
-* [Consensus](https://github.com/nebulasio/wiki/blob/master/consensus.md)
-* [Crypto](https://github.com/nebulasio/wiki/blob/master/crypto.md)
-* [Network](https://github.com/nebulasio/wiki/blob/master/network_protocol.md)
-* [Rpc](https://github.com/nebulasio/wiki/blob/master/rpc.md)
-* [NVM](https://github.com/nebulasio/wiki/blob/master/nvm.md)
-* [Smart Contracts](https://github.com/nebulasio/wiki/blob/master/smart_contract.md)
