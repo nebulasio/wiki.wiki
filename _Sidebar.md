@@ -1,4 +1,4 @@
 ### Basics
-### ÐApp Development
+### DApp Development
 ### Design Doc
 ### Infrastructure
