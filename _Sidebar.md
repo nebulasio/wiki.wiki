@@ -3,7 +3,7 @@
 ### DApp Development
 - [Smart Contracts](https://github.com/nebulasio/wiki/blob/master/smart_contract.md)
 
-### Design Doc
+### Design
 - [Blockchain](https://github.com/nebulasio/wiki/blob/master/blockchain.md)
 - [MerkleTrie](https://github.com/nebulasio/wiki/blob/master/merkle_trie.md)
 - [Consensus](https://github.com/nebulasio/wiki/blob/master/consensus.md)
