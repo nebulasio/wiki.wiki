@@ -1,14 +1,31 @@
-## Welcome to the Nebulas Wiki
-Nebulas is the first global Blockchain Search Engine in the world.
-Using a universal standard of value to help users find high-value DApps and other information quickly.
-Using a developer-friendly positive feedback mechanism to build a self-evolved Blockchain APP Platform based on value incentives.
-Provide better user experiences, now everyone can use Blockchain.
+# Welcome to the Nebulas Wiki
 
-## Design
-[Design Overview](https://github.com/nebulasio/wiki/blob/master/overview.md)
+Nebulas is a decentralized platform which provides a search framework for all blockchains, with the following three core features:
+ * Value Ranking (Nebulas Rank)
+ * Self-evolving (Nebulas Force)
+ * Incentive (Developer Incentive Protocol)
 
+## Getting started
 
+To get the basic concepts of Nebulas visit the Nebulas homepage over at [https://nebulas.io](https://nebulas.io). If you want to get a deeper understanding, start by reading the [technical whitepaper](https://nebulas.io/docs/NebulasTechnicalWhitepaper.pdf) and [non-technical whitepaper](https://nebulas.io/docs/NebulasWhitepaper.pdf).
+
+For getting started guides and documents, see here:
+ * [Tutorials](https://github.com/nebulasio/wiki/blob/master/tutorials.md)
+ * [Design Overview](https://github.com/nebulasio/wiki/blob/master/overview.md)
+ * [Developer/Management API](https://github.com/nebulasio/wiki/blob/master/rpc.md)
 
 ## Downloads
+
 Bleeding edge code can be cloned from the develop branch of their git repositories:
+
 https://github.com/nebulasio/go-nebulas (Go)
+
+## Community
+
+Nebulas Dev Team use slack as communication tools, please come to [Slack](https://nebulasio.herokuapp.com/) to join us.
+
+## Contribution
+
+Nebulas Dev Team use issues to manage features and bugs. The [TODO](https://github.com/nebulasio/go-nebulas/issues?q=is%3Aissue+is%3Aopen+label%3ATODO) are the working items we are working on, the [Help Wanted](https://github.com/nebulasio/go-nebulas/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) are the features that we'd like community developers/contributors can help on implementation.
+
+We are very glad that you are considering to help Nebulas Team or go-nebulas project, including but not limited to source code, documents or others.
