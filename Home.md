@@ -12,7 +12,7 @@ To get the basic concepts of Nebulas visit the Nebulas homepage over at [https:/
 For getting started guides and documents, see here:
  * [Tutorials](https://github.com/nebulasio/wiki/blob/master/tutorials.md)
  * [Design Overview](https://github.com/nebulasio/wiki/blob/master/overview.md)
- * [Developer/Management API](https://github.com/nebulasio/wiki/blob/master/rpc.md)
+ * [Development/Management API](https://github.com/nebulasio/wiki/blob/master/rpc.md)
 
 ## Downloads
 
