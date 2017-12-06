@@ -22,7 +22,7 @@ https://github.com/nebulasio/go-nebulas (Go)
 
 ## Community
 
-Nebulas Dev Team use slack as communication tools, please come to [Slack](https://nebulasio.herokuapp.com/) to join us.
+Nebulas Dev Team use slack as communication tools, please join [Nebulas IO on Slack](https://nebulasio.herokuapp.com/).
 
 ## Contribution
 
