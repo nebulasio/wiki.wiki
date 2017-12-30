@@ -20,6 +20,10 @@ Bleeding edge code can be cloned from the develop branch of their git repositori
 
 https://github.com/nebulasio/go-nebulas (Go)
 
+## TestNet
+
+We are glad to release Nebulas Testnet here. You can use and join our [TestNet](https://github.com/nebulasio/wiki/blob/master/testnet.md) right now. 
+
 ## Community
 
 Nebulas Dev Team use slack as communication tools, please join [Nebulas IO on Slack](https://nebulasio.herokuapp.com/).
