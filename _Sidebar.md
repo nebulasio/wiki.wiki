@@ -2,7 +2,7 @@
 
 - [Tutorials](https://github.com/nebulasio/wiki/blob/master/tutorials.md)
 - [Design Overview](https://github.com/nebulasio/wiki/blob/master/overview.md)
-- [Development/Management API](https://github.com/nebulasio/wiki/blob/master/rpc.md)
+- [User/Admin API](https://github.com/nebulasio/wiki/blob/master/rpc.md)
 
 ### DApp Development
 
