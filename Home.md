@@ -32,8 +32,9 @@ Nebulas Dev Team use slack as communication tools, please join [Nebulas IO on Sl
 
 Nebulas Dev Team use issues to manage features and bugs. The [TODO](https://github.com/nebulasio/go-nebulas/issues?q=is%3Aissue+is%3Aopen+label%3ATODO) are the working items we are working on, the [Help Wanted](https://github.com/nebulasio/go-nebulas/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) are the features that we'd like community developers/contributors can help on implementation.
 
+We are very glad that you are considering to help Nebulas Team or go-nebulas project, including but not limited to source code, documents or others.
+
 ## DevelopBlog 
  * [Debuging with gdb](https://github.com/nebulasio/wiki/blob/master/develop/debuging-with-gdb.md)
  * [Neb don't generate coredump file](https://github.com/nebulasio/wiki/blob/master/develop/neb-dont-generate-coredump-file.md)
 
-We are very glad that you are considering to help Nebulas Team or go-nebulas project, including but not limited to source code, documents or others.
