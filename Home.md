@@ -24,6 +24,13 @@ https://github.com/nebulasio/go-nebulas (Go)
 
 We are glad to release Nebulas Testnet here. You can use and join our [TestNet](https://github.com/nebulasio/wiki/blob/master/testnet.md) right now. 
 
+## Roadmap
+
+All releases and goals are [here](https://github.com/nebulasio/wiki/blob/master/roadmap.md).
+
+ _Attention:recently, the scammers is very active, plz carefully discern._
+
+
 ## Community
 
 Nebulas Dev Team use slack as communication tools, please join [Nebulas IO on Slack](https://nebulasio.herokuapp.com/).
