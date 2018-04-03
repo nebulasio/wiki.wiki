@@ -28,7 +28,7 @@ We are glad to release Nebulas Testnet here. You can use and join our [TestNet](
 
 All releases and goals are [here](https://github.com/nebulasio/wiki/blob/master/roadmap.md).
 
- _Attention:recently, the scammers is very active, plz carefully discern._
+ _Attention:recently, the scammers are very active, plz carefully discern._
 
 
 ## Community
