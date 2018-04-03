@@ -28,12 +28,12 @@ We are glad to release Nebulas Testnet here. You can use and join our [TestNet](
 
 All releases and goals are [here](https://github.com/nebulasio/wiki/blob/master/roadmap.md).
 
- _Attention:recently, the scammers are very active, plz carefully discern._
-
 
 ## Community
 
 Nebulas Dev Team use slack as communication tools, please join [Nebulas IO on Slack](https://nebulasio.herokuapp.com/).
+
+ _Attention:recently, the scammers are very active, plz carefully discern._
 
 ## Contribution
 
