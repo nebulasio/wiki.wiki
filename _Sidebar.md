@@ -5,6 +5,7 @@
 - [Technical Whitepaper](https://nebulas.io/docs/NebulasTechnicalWhitepaper.pdf)
 - [Non-technical Whitepaper](https://nebulas.io/docs/NebulasWhitepaper.pdf)
 - How-to
+  - [Develop](https://github.com/nebulasio/wiki/tree/master/develop)
   - [Delve](https://github.com/nebulasio/wiki/blob/3b7a27c43177849fbb7933a47106b39a64e3625a/delve.md)(Chinese Ver.)
   - [Contribute](https://github.com/nebulasio/wiki/blob/master/contribute.md)
 - [TODOs](https://github.com/nebulasio/wiki/blob/3b7a27c43177849fbb7933a47106b39a64e3625a/todo.md)(Chinese Ver.)
