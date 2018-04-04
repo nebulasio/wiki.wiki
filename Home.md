@@ -40,13 +40,13 @@ https://github.com/nebulasio/neb.js (API)
 
 Welcome to join [Nebulas mainnet](https://github.com/nebulasio/wiki/blob/master/mainnet.md) released at the end of Q1 2018.
 
-## TestNet
+## Testnet
 
-A full-featured [Nebulas TestNet](https://github.com/nebulasio/wiki/blob/master/testnet.md) is available now,allowing developers to interact with Nebulas freely.  
+A functional equivalent [Nebulas Testnet](https://github.com/nebulasio/wiki/blob/master/testnet.md) is available now,allowing developers to interact with Nebulas freely.  
 
 ## Roadmap
 
-All releases and goals are [here](https://github.com/nebulasio/wiki/blob/master/roadmap.md).
+Nebulas releases and development roadmap are [here](https://github.com/nebulasio/wiki/blob/master/roadmap.md).
 
 
 ## Community
