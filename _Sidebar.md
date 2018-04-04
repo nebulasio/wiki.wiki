@@ -5,7 +5,8 @@
 - [Technical Whitepaper](https://nebulas.io/docs/NebulasTechnicalWhitepaper.pdf)
 - [Non-technical Whitepaper](https://nebulas.io/docs/NebulasWhitepaper.pdf)
 - How-to
-  - [Debug](https://github.com/nebulasio/wiki/blob/3b7a27c43177849fbb7933a47106b39a64e3625a/delve.md)(Chinese Ver.)
+  - [Delve](https://github.com/nebulasio/wiki/blob/3b7a27c43177849fbb7933a47106b39a64e3625a/delve.md)(Chinese Ver.)
+  - [Contribute](https://github.com/nebulasio/wiki/blob/master/contribute.md)
 - [TODOs](https://github.com/nebulasio/wiki/blob/3b7a27c43177849fbb7933a47106b39a64e3625a/todo.md)(Chinese Ver.)
 - [Releases](https://github.com/nebulasio/go-nebulas/releases)
 - [FAQs](https://github.com/nebulasio/wiki/blob/master/FAQ.md)
@@ -50,6 +51,7 @@
   - [Nebulas V8](https://github.com/nebulasio/wiki/blob/master/nebulas_v8.md)
   - [LLVM](https://github.com/nebulasio/wiki/blob/master/llvm_engine.md)
 - [Storage](https://github.com/nebulasio/wiki/blob/81818775aa885c6ea5cf82bd56c1ed1499773469/tutorials/%5BEnglish%5D%20Nebulas%20101%20-%2004%20Smart%20Contract%20Storage.md)
+- [Licensing](https://github.com/nebulasio/wiki/blob/master/licensing.md)
 
 ### R&D
 
