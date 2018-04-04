@@ -36,7 +36,6 @@
 - RPC
   - [API](https://github.com/nebulasio/wiki/blob/master/rpc.md)
   - [Admin](https://github.com/nebulasio/wiki/blob/master/rpc_admin.md)
-
 - [Javascript API](https://github.com/nebulasio/neb.js/blob/master/README.md)
 
 ### Facilities
