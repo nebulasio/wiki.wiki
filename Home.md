@@ -16,7 +16,10 @@ To get the basic concepts of Nebulas visit the Nebulas homepage over at [https:/
 For getting started guides and documents, see here:
  * [Tutorials](https://github.com/nebulasio/wiki/blob/master/tutorials.md)
  * [Design Overview](https://github.com/nebulasio/wiki/blob/master/overview.md)
+ * [Smart Contract](https://github.com/nebulasio/wiki/blob/master/smart_contract.md)
+ * [NVM](https://github.com/nebulasio/wiki/blob/master/nvm.md)
  * RPC [API](https://github.com/nebulasio/wiki/blob/master/rpc.md) | [Admin](https://github.com/nebulasio/wiki/blob/master/rpc_admin.md)
+ * [Nebulas Research](https://github.com/nebulasio/research/blob/master/README.md)
 
 ## Downloads
 
