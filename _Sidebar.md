@@ -2,9 +2,8 @@
 
 - [Tutorials](https://github.com/nebulasio/wiki/blob/master/tutorials.md)
 - [Overview](https://github.com/nebulasio/wiki/blob/master/overview.md)
-- RPC
-  - [API](https://github.com/nebulasio/wiki/blob/master/rpc.md)
-  - [Admin](https://github.com/nebulasio/wiki/blob/master/rpc_admin.md)
+- [Technical Whitepaper](https://nebulas.io/docs/NebulasTechnicalWhitepaper.pdf)
+- [Non-technical Whitepaper](https://nebulas.io/docs/NebulasWhitepaper.pdf)
 - [Releases](https://github.com/nebulasio/go-nebulas/releases)
 - [FAQs](https://github.com/nebulasio/wiki/blob/master/FAQ.md)
 
@@ -13,19 +12,35 @@
 - [Blockchain](https://github.com/nebulasio/wiki/blob/master/blockchain.md)
 - [MerkleTrie](https://github.com/nebulasio/wiki/blob/master/merkle_trie.md)
 - [Consensus](https://github.com/nebulasio/wiki/blob/master/consensus.md)
-- [Address](https://github.com/nebulasio/wiki/blob/master/address.md)
+- [Transaction](https://github.com/nebulasio/wiki/blob/master/transaction_process.md)
 - [Event](https://github.com/nebulasio/wiki/blob/master/event.md)
 - [Gas](https://github.com/nebulasio/wiki/blob/master/gas.md)
+- [Log](https://github.com/nebulasio/wiki/blob/master/log.md)
+- [Address](https://github.com/nebulasio/wiki/blob/master/address.md)
+
+### Nebulas Ecology
+
+- [Explorer](https://github.com/nebulasio/explorer/blob/develop/README.md)
+- [Web-Wallet](https://github.com/nebulasio/web-wallet/blob/master/README.md)
+- [Desk-Wallet](https://github.com/nebulasio/desk-wallet/blob/master/README.md)
 
 ### DApp Development
 
 - [Smart Contracts](https://github.com/nebulasio/wiki/blob/master/smart_contract.md)
 - [NRC20](https://github.com/nebulasio/wiki/blob/master/NRC20.md)
+- RPC
+  - [API](https://github.com/nebulasio/wiki/blob/master/rpc.md)
+  - [Admin](https://github.com/nebulasio/wiki/blob/master/rpc_admin.md)
+
+- [Javascript API](https://github.com/nebulasio/neb.js/blob/master/README.md)
 
 ### Infrastructure
 
 - [Network](https://github.com/nebulasio/wiki/blob/master/network_protocol.md)
 - [Crypto](https://github.com/nebulasio/wiki/blob/master/crypto.md)
 - [NVM](https://github.com/nebulasio/wiki/blob/master/nvm.md)
-- [Log](https://github.com/nebulasio/wiki/blob/master/log.md)
 
+### R&D
+
+- [NR](https://github.com/nebulasio/research/tree/master/nr)
+- [PoD](https://github.com/nebulasio/research/tree/master/pod)
