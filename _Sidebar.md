@@ -4,6 +4,9 @@
 - [Overview](https://github.com/nebulasio/wiki/blob/master/overview.md)
 - [Technical Whitepaper](https://nebulas.io/docs/NebulasTechnicalWhitepaper.pdf)
 - [Non-technical Whitepaper](https://nebulas.io/docs/NebulasWhitepaper.pdf)
+- How-to
+  - [Debug](https://github.com/nebulasio/wiki/blob/3b7a27c43177849fbb7933a47106b39a64e3625a/delve.md)(Chinese Ver.)
+- [TODOs](https://github.com/nebulasio/wiki/blob/3b7a27c43177849fbb7933a47106b39a64e3625a/todo.md)(Chinese Ver.)
 - [Releases](https://github.com/nebulasio/go-nebulas/releases)
 - [FAQs](https://github.com/nebulasio/wiki/blob/master/FAQ.md)
 
@@ -33,6 +36,11 @@
   - [Admin](https://github.com/nebulasio/wiki/blob/master/rpc_admin.md)
 
 - [Javascript API](https://github.com/nebulasio/neb.js/blob/master/README.md)
+
+### Facilities
+
+- [Crash_reporter](https://github.com/nebulasio/wiki/blob/3b7a27c43177849fbb7933a47106b39a64e3625a/crash_reporter.md)
+- [Console](https://github.com/nebulasio/wiki/blob/master/console.md)
 
 ### Infrastructure
 
