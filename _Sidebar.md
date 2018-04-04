@@ -39,6 +39,9 @@
 - [Network](https://github.com/nebulasio/wiki/blob/master/network_protocol.md)
 - [Crypto](https://github.com/nebulasio/wiki/blob/master/crypto.md)
 - [NVM](https://github.com/nebulasio/wiki/blob/master/nvm.md)
+  - [Nebulas V8](https://github.com/nebulasio/wiki/blob/master/nebulas_v8.md)
+  - [LLVM](https://github.com/nebulasio/wiki/blob/master/llvm_engine.md)
+- [Storage](https://github.com/nebulasio/wiki/blob/81818775aa885c6ea5cf82bd56c1ed1499773469/tutorials/%5BEnglish%5D%20Nebulas%20101%20-%2004%20Smart%20Contract%20Storage.md)
 
 ### R&D
 
