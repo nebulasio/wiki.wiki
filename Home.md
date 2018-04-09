@@ -3,7 +3,7 @@
 Nebulas is a decentralized platform which provides a search framework for all blockchains, with the following three core features:
  * Value Ranking (Nebulas Rank)
  * Self-evolving (Nebulas Force)
- * Incentive (Developer Incentive Protocol)
+ * Incentive (Nebulas Incentive)
 
  ## License
 
